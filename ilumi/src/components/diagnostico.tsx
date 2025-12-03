@@ -21,14 +21,14 @@ const etapas = [
     titulo: "Aprovação",
     texto1: "Apresentamos o plano de forma clara e visual, você acompanha cada etapa, aprova direcionamentos e participa das decisões estratégicas com total transparência.",
     imagemEsquerda: false,
-    imagem: "/image-cards/aprovacao.jpg",
+    imagem: "/image-cards/aprovado.jpg",
   },
   {
     titulo: "Execução",
     texto1:
       "Nossa equipe coloca em prática todo o plano: identidade visual, campanhas, conteúdos e anúncios. Entregamos uma presença digital completa e profissional para sua marca.",
     imagemEsquerda: true,
-    imagem: "/image-cards/execucao.jpg", //TODO: falta essa imagem
+    imagem: "/image-cards/execucao.jpg", 
   },
   {
     titulo: "Monitoramento",
